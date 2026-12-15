@@ -731,7 +731,6 @@ github.blog##nav .btn-mktg
 ||github.com/github-copilot/chat$xhr,1p
 ||github.com/search/warm_blackbird_caches$xhr,1p
 ||github.githubassets.com/assets/chunk-ui_packages_copilot-dashboard-entrypoint-element_copilot-dashboard-entrypoint-element_ts-*$script,domain=github.com
-||github.githubassets.com/assets/copilot-chat-*$script,domain=github.com
 ||github.githubassets.com/assets/global-copilot-menu-*$script,domain=github.com
 ||github.githubassets.com/assets/ui_packages_analytics-provider_*$script,domain=github.com
 ||github.githubassets.com/assets/ui_packages_copilot-auth-token_*$script,domain=github.com
