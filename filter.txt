@@ -1233,6 +1233,7 @@ yiffer.xyz##div.undefined.relative.flex-col.flex.overflow-hidden:has(label:has-t
 ||youtube.com/embed/*$subdocument,3p,removeparam=origin
 ||youtube.com/embed/*$subdocument,3p,removeparam=widget_referrer
 ||youtube.com^$document,removeparam=sub_confirmation
+www.youtube.com##.you-chat-entrypoint-button
 www.youtube.com##.ytd-search ytd-shelf-renderer.ytd-item-section-renderer.style-scope:has(h2:has-text(For you))
 www.youtube.com##.ytd-search ytd-shelf-renderer.ytd-item-section-renderer.style-scope:has(h2:has-text(People also watched))
 www.youtube.com##.ytd-search ytd-shelf-renderer.ytd-item-section-renderer.style-scope:has(h2:has-text(Previously watched))
